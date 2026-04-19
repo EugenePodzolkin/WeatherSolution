@@ -1,0 +1,52 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37203.1
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WeatherWebAPI", "WeatherWebAPI\WeatherWebAPI.csproj", "{85DCB551-BD87-4935-8838-DAE5955A12D5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Weather.Processing", "Weather.Processing\Weather.Processing.csproj", "{934268BA-C816-4B48-9CE1-F2B9A7A8E6B7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Weather.Core", "Weather.Core\Weather.Core.csproj", "{731B19AC-70A3-4B16-B135-7D96F62AE348}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Weather.Infrastructure", "Weather.Infrastructure\Weather.Infrastructure.csproj", "{5D0FC42B-9E07-48B5-8E70-6023D495CC33}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "k8s", "k8s", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+	ProjectSection(SolutionItems) = preProject
+		k8s\mongo-service.yaml = k8s\mongo-service.yaml
+		k8s\mongo.yaml = k8s\mongo.yaml
+		k8s\weatherwebapi.yaml = k8s\weatherwebapi.yaml
+		k8s\weatherprocessing.yaml = k8s\weatherprocessing.yaml
+		k8s\weatherwebapi-service.yaml = k8s\weatherwebapi-service.yaml
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{85DCB551-BD87-4935-8838-DAE5955A12D5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{85DCB551-BD87-4935-8838-DAE5955A12D5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{85DCB551-BD87-4935-8838-DAE5955A12D5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{85DCB551-BD87-4935-8838-DAE5955A12D5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{934268BA-C816-4B48-9CE1-F2B9A7A8E6B7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{934268BA-C816-4B48-9CE1-F2B9A7A8E6B7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{934268BA-C816-4B48-9CE1-F2B9A7A8E6B7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{934268BA-C816-4B48-9CE1-F2B9A7A8E6B7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{731B19AC-70A3-4B16-B135-7D96F62AE348}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{731B19AC-70A3-4B16-B135-7D96F62AE348}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{731B19AC-70A3-4B16-B135-7D96F62AE348}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{731B19AC-70A3-4B16-B135-7D96F62AE348}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5D0FC42B-9E07-48B5-8E70-6023D495CC33}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5D0FC42B-9E07-48B5-8E70-6023D495CC33}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5D0FC42B-9E07-48B5-8E70-6023D495CC33}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5D0FC42B-9E07-48B5-8E70-6023D495CC33}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A838991F-C76A-47E7-A0EF-6DB2E9CFCD27}
+	EndGlobalSection
+EndGlobal

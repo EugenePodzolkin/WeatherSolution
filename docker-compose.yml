@@ -1,0 +1,38 @@
+version: "3.8"
+
+services:
+  weatherwebapi:
+    build:
+      context: .
+      dockerfile: WeatherWebAPI/Dockerfile
+    ports:
+      - 7162:8081
+      - 5008:8080
+    depends_on:
+      - weather.mongodb
+    environment:
+      - MONGO_CONNECTION=mongodb://mongo:27017
+      - ASPNETCORE_URLS=http://0.0.0.0:8080
+      - ASPNETCORE_ENVIRONMENT=Development
+
+  weather.processing:
+    build:
+      context: .
+      dockerfile: Weather.Processing/Dockerfile
+    depends_on:
+      - weather.mongodb
+    environment:
+      - MONGO_CONNECTION=mongodb://mongo:27017
+
+  weather.mongodb:
+    image: mongo:7
+    container_name: mongo
+    ports:
+      - 27017:27017
+    volumes:
+      - mongo_data:/data/db
+      
+      
+volumes:
+  mongo_data:
+      

@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: weathersolution-weather-processing
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: weathersolution-weather.processing
+  template:
+    metadata:
+      labels:
+        app: weathersolution-weather.processing
+    spec:
+      containers:
+        - name: weathersolution
+          image: podzolkin/weathersolution-weather.processing:v1.0.5
+          env:
+            - name: ConnectionStrings__MongoDb
+              value: mongodb://mongo:27017
