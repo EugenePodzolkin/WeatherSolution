@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: weathersolution-weatherwebapi
-          image: podzolkin/weathersolution-weatherwebapi:v1.0.5
+          image: podzolkin/weathersolution-weatherwebapi:v1.0.6
           ports:
             - containerPort: 8080
           env:

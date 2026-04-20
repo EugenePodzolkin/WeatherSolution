@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: weathersolution
-          image: podzolkin/weathersolution-weather.processing:v1.0.5
+          image: podzolkin/weathersolution-weather.processing:v1.0.6
           env:
             - name: ConnectionStrings__MongoDb
               value: mongodb://mongo:27017
